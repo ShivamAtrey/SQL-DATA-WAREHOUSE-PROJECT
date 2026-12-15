@@ -38,7 +38,7 @@ This project involves:
 
 Everything is for Free!
 - **[Datasets](datasets/):** Access to the project dataset (csv files).
-- **[MYSQL WORKBENCH](https://dev.mysql.com/downloads/workbench/):**
+- **[MYSQL WORKBENCH](https://dev.mysql.com/downloads/workbench/):** Download MYSQL WORKBENCH for your device.
 - **[Git Repository](https://github.com/):** Set up a GitHub account and repository to manage, version, and collaborate on your code efficiently.
 - **[DrawIO](https://www.drawio.com/):** Design data architecture, models, flows, and diagrams.
 - **[Notion](https://www.notion.com/):** All-in-one tool for project management and organization.
