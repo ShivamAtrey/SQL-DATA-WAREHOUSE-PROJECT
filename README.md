@@ -72,8 +72,6 @@ Develop SQL-based analytics to deliver detailed insights into:
 
 These insights empower stakeholders with key business metrics, enabling strategic decision-making.  
 
-For more details, refer to [docs/requirements.md](docs/requirements.md).
-
 ## 📂 Repository Structure
 ```
 data-warehouse-project/
@@ -108,7 +106,7 @@ This project is licensed under the [MIT License](LICENSE). You are free to use, 
 
 ## 🌟 About Me
 
-Hi there! I'm **SHIVAM ATREY**. I’m an IT professional and passionate DATA ANALYST!
+Hi there! I'm **SHIVAM ATREY**. I’m an IT professional and passionate DATA ANALYST! I have created this project following DATA WITH BARAA 30 hours Youtube SQL Bootcamp and did a transition from SQL Server to MYSQL WORKBENCH.
 
 Let's stay in touch! Feel free to connect with me on the following platforms:
 
