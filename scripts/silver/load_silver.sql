@@ -152,7 +152,7 @@ cntry
 )
 select
 replace(cid, '-', '') as cid,
-case when trim(cntry) in ('US', 'USA') then 'Uniten States'
+case when trim(cntry) in ('US', 'USA') then 'United States'
 	 when trim(cntry) = 'DE' then 'Germany'
      when trim(cntry) = '' or trim(cntry) is null then 'Unknown'
      else trim(cntry)
